@@ -1,4 +1,4 @@
-fastapi
+fastapi[stamdard]
 uvicorn
 pydantic
 tensorflow

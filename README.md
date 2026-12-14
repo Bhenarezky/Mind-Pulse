@@ -135,9 +135,9 @@ app/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/ALPHARESZ/Mind_Sentiment.git
+git clone https://github.com/Bhenarezky/Mind-Pulse.git
 
-cd Mind_Sentiment
+cd Mind_Pulse
 ```
 
 ### Create Virtual Environment
